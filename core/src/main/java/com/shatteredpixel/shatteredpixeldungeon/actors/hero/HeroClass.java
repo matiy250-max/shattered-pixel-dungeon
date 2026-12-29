@@ -248,6 +248,11 @@ public enum HeroClass {
 
 		new PotionOfStrength().identify();
 		new ScrollOfMirrorImage().identify();
+	Dungeon.gold += 50000;
+new RingOfWealth().upgrade(15).identify().collect();
+new ScrollOfUpgrade().quantity(50).identify().collect();
+new PotionOfStrength().quantity(10).identify().collect();
+new PotionOfHealing().quantity(20).identify().collect();
 	}
 
 	private static void initCleric( Hero hero ) {
@@ -263,7 +268,12 @@ public enum HeroClass {
 
 		new PotionOfPurity().identify();
 		new ScrollOfRemoveCurse().identify();
-	}
+	Dungeon.gold += 50000;
+new RingOfWealth().upgrade(15).identify().collect();
+new ScrollOfUpgrade().quantity(50).identify().collect();
+new PotionOfStrength().quantity(10).identify().collect();
+new PotionOfHealing().quantity(20).identify().collect();
+}
 
 	public String title() {
 		return Messages.get(HeroClass.class, name());
